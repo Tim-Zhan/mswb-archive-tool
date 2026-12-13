@@ -8,7 +8,7 @@
 
 ## 下载
 
-到 [Releases](https://github.com/Tim-Zhan/mswb-archive-tool/releases/latest) 下载 `MSWB-Archive-Tool.exe`（约 11 MB，双击即用，不用装 Python）。
+到 [Releases](https://github.com/Tim-Zhan/mswb-archive-tool/releases/latest) 下载 `MSWB-Archive-Tool-2.1.0.exe`（约 11 MB，双击即用，不用装 Python）。
 
 ## 怎么用
 
