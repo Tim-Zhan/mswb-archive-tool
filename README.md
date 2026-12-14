@@ -10,6 +10,8 @@
 
 到 [Releases](https://github.com/Tim-Zhan/mswb-archive-tool/releases/latest) 下载 `MSWB-Archive-Tool-2.1.0.exe`（约 11 MB，双击即用，不用装 Python）。
 
+同一份 Release 里还附了微软官方的白板安装包 `Microsoft.Whiteboard_20.11214.5532.AppxBundle`（154 MB，原样未修改）。白板装坏了、想退回官方版时，卸载后双击它就能装回去，不用去商店。双击没反应的话，先去商店装一个「应用安装程序」。
+
 ## 怎么用
 
 双击打开，第一页是「一键」，五个按钮：
